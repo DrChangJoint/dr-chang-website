@@ -70,3 +70,9 @@ footer{background:var(--dark) url(images/bg-pattern.webp) center/cover no-repeat
 
 .hero .sub{color:#33536b;font-weight:500}
 @media(max-width:760px){.hero-home,.hero-en{min-height:0;display:block}}
+@media(max-width:760px){
+.hero-home,.hero-en{background:linear-gradient(160deg,var(--light),#fff);padding:2rem 1rem 1.4rem}
+.hero-text{background:none;padding:0;backdrop-filter:none}
+.hero-home::after,.hero-en::after{content:"";display:block;height:320px;margin-top:1.4rem;border-radius:18px;background:url(images/hero-main.webp) 72% 18%/cover no-repeat}
+.hero-en::after{background-image:url(images/hero-en.webp)}
+}
