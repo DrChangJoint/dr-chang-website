@@ -315,7 +315,10 @@ V1.1 的 19 張圖已全數上站，整體風格一致（淺藍底、圓潤插�
 4. **智慧手術室全景**（P1，科技區背景或英文版）1600×900，`assets/images/tech-smart-or.webp`
    Prompt：`Wide semi-realistic illustration of a smart operating room: navigation screens, mixed-reality headset, robotic arm silhouette in background, deep navy #0d3a5f with cyan accents, calm and clean, no patients' faces, no blood, no readable text.`
    Alt：`智慧手術室示意圖`
-5. **數位分身／力線量測**（P2）1200×800，`assets/images/tech-digital-twin.webp` — 全身力線（hip-knee-ankle axis）全息量測圖，衛教文「為什麼手術要量力線」也可共用。
+5. **即視髖 AccuHip 主視覺**（P0，與 AccuKnee 主視覺成對；醫師 2026-12-30 補充：第21屆國家新創獎・學研新創獎）1600×1000，`assets/images/tech-accuhip-hero.webp`
+   Prompt：`Semi-realistic medical technology illustration: orthopedic surgeon wearing a mixed-reality headset in a modern operating room, glowing cyan holographic hip joint and acetabular cup with a translucent safe-zone cone floating in front, deep navy background #0d3a5f, teal light accents #1b7f9e, clean futuristic, no blood, no readable text on screens.`
+   Alt：`即視髖 AccuHip 人工髖關節手術 MR 輔助系統示意圖`
+6. **數位分身／力線量測**（P2）1200×800，`assets/images/tech-digital-twin.webp` — 全身力線（hip-knee-ankle axis）全息量測圖，衛教文「為什麼手術要量力線」也可共用。
 
 ### 7.4 V1.2 優先順序建議
 
