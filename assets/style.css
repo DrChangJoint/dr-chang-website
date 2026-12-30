@@ -33,3 +33,37 @@ article ul{margin:0 0 1.1rem 1.4rem}
 footer{background:var(--dark);color:#cfe0ef;padding:2rem 1rem;margin-top:2rem;font-size:.92rem}
 footer a{color:#fff}
 @media(max-width:640px){.hero h1{font-size:1.55rem}article h1{font-size:1.4rem}}
+
+/* V1.1 圖片整合 */
+img{max-width:100%;height:auto;display:block}
+.hero-home{background:url(images/hero-main.webp) center right/cover no-repeat #eaf3fa;padding:4.5rem 1rem}
+.hero-en{background:url(images/hero-en.webp) center right/cover no-repeat #eaf3fa;padding:4.5rem 1rem}
+.hero-text{max-width:560px}
+.about-grid{display:grid;grid-template-columns:300px 1fr;gap:2rem;align-items:start}
+.portrait{width:100%;border-radius:18px;box-shadow:0 8px 24px rgba(13,58,95,.15)}
+.card{padding:0;overflow:hidden}
+.card-img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card-body{padding:1.2rem}
+.category-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.2rem}
+.category-card{position:relative;border:0;padding:0;border-radius:14px;overflow:hidden;cursor:pointer;background:none;font:inherit;text-align:left}
+.category-img{width:100%;aspect-ratio:2/1;object-fit:cover}
+.category-card span{position:absolute;left:1rem;bottom:.8rem;background:rgba(13,58,95,.88);color:#fff;font-weight:700;padding:.25rem 1rem;border-radius:999px}
+.category-card:hover span{background:var(--accent)}
+.news-layout{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:1.6rem;align-items:center}
+.news-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px}
+.news-layout .news-item{border-bottom:0}
+.clinic-layout{display:grid;grid-template-columns:minmax(260px,460px) 1fr;gap:1.6rem;align-items:center}
+.clinic-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px}
+.article-cover{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin-bottom:1.6rem}
+.not-found{text-align:center;max-width:640px}
+.not-found img{margin:0 auto 1.2rem;border-radius:18px}
+.not-found h1{color:var(--dark);margin-bottom:.6rem}
+footer{background:var(--dark) url(images/bg-pattern.webp) center/cover no-repeat;background-blend-mode:multiply}
+@media(max-width:760px){
+.hero-home,.hero-en{background-position:74% center;padding:2.2rem 1rem 15rem}
+.hero-text{background:rgba(255,255,255,.82);border-radius:16px;padding:1.2rem;backdrop-filter:blur(2px)}
+.about-grid{grid-template-columns:1fr}
+.portrait{max-width:340px;margin:auto}
+.category-grid{grid-template-columns:1fr}
+.news-layout,.clinic-layout{grid-template-columns:1fr}
+}

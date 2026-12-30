@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 上線後將 example.com 換成正式網域 -->
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://example.com/index.html</loc></url>
-<url><loc>https://example.com/education.html</loc></url>
-<url><loc>https://example.com/news.html</loc></url>
-<url><loc>https://example.com/clinic.html</loc></url>
-<url><loc>https://example.com/en/index.html</loc></url>
-<url><loc>https://example.com/articles/walk-more-recovery.html</loc></url>
-<url><loc>https://example.com/articles/numbness-after-tka.html</loc></url>
-<url><loc>https://example.com/articles/xray-severe-no-pain.html</loc></url>
-<url><loc>https://example.com/articles/night-pain.html</loc></url>
-<url><loc>https://example.com/articles/airport-mri.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/index.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/education.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/news.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/clinic.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/en/index.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/articles/walk-more-recovery.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/articles/numbness-after-tka.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/articles/xray-severe-no-pain.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/articles/night-pain.html</loc></url>
+<url><loc>https://drchangjoint.github.io/dr-chang-website/articles/airport-mri.html</loc></url>
 </urlset>

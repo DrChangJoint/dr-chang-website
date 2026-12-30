@@ -56,6 +56,13 @@
 3. 張書豪醫師確認後改 `status: published`。
 4. Muse 轉 HTML、更新列表與 sitemap、commit 並發布，回報連結。
 
+## 圖片生成需求
+
+網站需要的圖片（hero、醫師形象、專長圖、文章封面、OG 圖、favicon 等）
+清單、規格與可直接複製的生成 prompt，見 [`IMAGE_REQUIREMENTS.md`](IMAGE_REQUIREMENTS.md)。
+生成圖片的 AI 依該文件交付（檔名、尺寸、風格、禁忌），完成後交 Muse 整合上站；
+中文文字逐字檢查，卡通醫師不戴眼鏡、年輕像本人，不血腥、不療效暗示。
+
 ## Drive 供稿備案路徑
 
 若 ChatGPT / Gemini 無法直接寫入 GitHub，沿用既有模式：
