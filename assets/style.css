@@ -87,3 +87,28 @@ footer{background:var(--dark) url(images/bg-pattern.webp) center/cover no-repeat
 .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:.7rem 1.4rem;border-radius:999px}
 .btn:hover{background:var(--accent);text-decoration:none}
 @media(max-width:760px){.profile-cols{grid-template-columns:1fr}}
+
+/* V1.2 醫療科技與新增圖 */
+.cards-4{grid-template-columns:repeat(4,1fr)}
+.tech{background:var(--dark);color:#dcebf7}
+.tech h2{color:#fff;border-left-color:#39c2d7}
+.tech .lead{color:#cfe0ef;max-width:820px;margin-bottom:1.4rem}
+.tech-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.tech-card{background:#123f66;border:1px solid #1f5a86;border-radius:14px;overflow:hidden}
+.tech-card img{width:100%;aspect-ratio:8/5;object-fit:cover}
+.tech-card .card-body h3{color:#fff}
+.tech-card .card-body p{color:#cfe0ef}
+.tech-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.tech-cards .tech-card img{aspect-ratio:3/2}
+.tech-note{font-size:.85rem;color:#9fc3dd;margin-top:1rem}
+.tech-wide{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:14px;margin-top:1rem}
+.journey-scroll{overflow-x:auto;border-radius:14px}
+.journey-img{width:100%;min-width:720px;aspect-ratio:8/3;object-fit:cover}
+.journey-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.journey-steps div{background:#f4f9fd;border:1px solid #dbe7f1;border-radius:12px;padding:1rem}
+.journey-steps h3{color:var(--dark);font-size:1rem;margin-bottom:.3rem}
+.journey-steps p{color:var(--muted);font-size:.92rem}
+.clinic-portrait{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:top;border-radius:14px}
+@media(max-width:900px){.cards-4{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.tech-pair,.tech-cards{grid-template-columns:1fr}.journey-steps{grid-template-columns:1fr 1fr}.tech-wide{aspect-ratio:4/3}}
+@media(max-width:520px){.cards-4{grid-template-columns:1fr}.journey-steps{grid-template-columns:1fr}}
