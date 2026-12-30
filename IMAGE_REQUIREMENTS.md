@@ -261,3 +261,62 @@
 ## 6. 優先順序建議
 
 先做 P0 的 1、2、6、7（首頁門面＋分享＋頁籤），再做 3–5 專長卡與 8–12 文章封面，最後 13、14 與 P1。全部 P0 做完，網站從「純文字」變成完整圖文站。
+
+---
+
+## 7. V1.2 評估（2026-12-30，V1.1 上站後）
+
+V1.1 的 19 張圖已全數上站，整體風格一致（淺藍底、圓潤插圖、醫師不戴眼鏡、年輕）。以下分三部分：**要修的圖**、**可新增的圖**、**醫療科技風放置點**。生成規格比照第 5 節（WebP、≤400KB、不改名、無浮水印）；科技風圖另有專屬風格規範（見 7.3）。
+
+### 7.1 要修／要核對的圖（依優先級）
+
+| 優先級 | 檔案 | 問題 | 修法 |
+|---|---|---|---|
+| P0 核對 | `specialty-hip.webp`、`specialty-knee.webp` | 植入物為 AI 生成半寫實渲染，解剖與假體形狀（髖臼杯角度、股骨柄長度、膝假體襯墊）須醫師逐項核對；右側小圖示（走路／坐椅／爬梯）偏通用 icon，與主圖風格略不一致 | 醫師核對後決定：小修（重生成假體特寫）或換成「術前規劃螢幕＋假體」科技風版本（見 7.3 第 2、3 張），順便統一風格 |
+| P0 核對 | `articles/xray-severe-no-pain.webp` | 燈箱上膝 X 光為 AI 生成，骨骼形態須核對，避免病患誤認真實影像 | 核對無誤可留；或改成示意線條圖並在 alt 註明「示意圖」 |
+| P1 | `news-award-2026.webp` | 深藍底＋獎盃象徵插畫，與全站淺色風格落差大（目前當亮點可接受）；無真實獲獎感 | 有正式頒獎照片（2026-12-29 現場照）優先替換；或重生成淺藍底版本與全站一致 |
+| P1 | 醫師臉孔重複 | hero、portrait、og、category-decision、clinic、xray、not-found 共 7 張同臉同姿勢家族，連續瀏覽易膩 | 新增 2–3 種姿勢變體（側身講解、手術衣、與團隊討論）輪替，見 7.2 |
+| P2 | `bg-pattern.webp` | 紋理極淡，頁尾幾乎看不出來 | 可加深一階或維持；不影響閱讀可不修 |
+| P2 | `articles/airport-mri.webp` | MRI 機器外型簡化、機場安檢門比例略卡通 | 內容正確即可，屬風格選擇 |
+
+### 7.2 可新增的圖（一般風格，延續 V1.1）
+
+1. **半膝（單髁）專長卡**（P0）— 主治專長含微創半膝，但專長區只有膝／髖／AccuKnee 三卡，半膝是差異化項目值得獨立一卡（屆時專長區改 2×2 或四卡）。
+   - 尺寸 1200×800，檔名 `assets/images/specialty-uka.webp`
+   - Prompt：`Semi-realistic medical illustration of a unicompartmental (partial) knee replacement: knee joint cross-section showing only the inner compartment resurfaced with a small metallic implant, healthy cartilage preserved on the outer side, light blue background #eaf3fa, main blue #14507e, teal accent #1b7f9e, clean, no text, no blood.`
+   - Alt：`微創人工半膝（單髁）關節置換示意圖`
+2. **醫師姿勢變體 ×2**（P1）— 手術衣版（科技區用）、與家屬講解版（門診／衛教頁輪替）。尺寸 1000×1200，檔名 `doctor-scrubs.webp`、`doctor-consult.webp`。Prompt 骨架同 V1.1 醫師形象，換服裝與姿勢；不戴眼鏡、年輕、像本人（附參考照）。
+3. **就醫流程圖**（P1）— 門診頁新增「初診→評估→手術→復健回診」四格橫幅，家屬最需要的資訊。尺寸 1600×600，檔名 `clinic-journey.webp`。Prompt：`Four-panel flat illustration journey: elderly patient consultation, X-ray evaluation, surgery with navigation screen, walking rehabilitation with walker; light blue background, rounded shapes, consistent characters, no text.`
+4. **骨質疏鬆／骨折專長小圖**（P2）— 若專長區擴充。檔名 `specialty-osteoporosis.webp`，1200×800。
+5. **團隊／醫院外觀**（P2）— 門診頁放輔大醫院外觀或骨科團隊照（真實照片優先，需授權確認），提升信任感。檔名 `clinic-hospital.webp`。
+
+### 7.3 醫療科技風：放哪裡、怎麼放
+
+**結論：值得新增一個「醫療科技」亮點區，這是本站與一般醫師網站最大的差異化**（即視膝 AccuKnee 國家新創獎）。目前科技元素只有 AccuKnee 專長卡與得獎圖，份量不足。
+
+建議版面（首頁，專長區之後、衛教精選之前）：
+- 深藍底（#0d3a5f）全寬區塊，與淺色頁面形成對比，標題「醫療科技｜即視膝 AccuKnee 混合實境導航」
+- 左文右圖或三卡：①混合實境導航 ②3D 術前規劃 ③智慧手術室／導航精準定位；每卡一圖＋兩行說明＋得獎徽章
+- 同步在 news 頁得獎消息加一張科技圖；英文版首頁加同區塊（國際病患最吃科技敘事）
+
+科技風專屬規範：深藍底 #0d3a5f＋青色光暈 #1b7f9e、全息投影線框、半寫實渲染（不要卡通）、無血腥手術畫面、螢幕上不出現可讀文字／數字（避免 AI 亂碼）、不暗示療效保證。
+
+新增科技圖清單：
+
+1. **MR 導航主視覺**（P0，科技區主圖）1600×1000，`assets/images/tech-accuknee-hero.webp`
+   Prompt：`Semi-realistic medical technology illustration: orthopedic surgeon wearing a mixed-reality headset in a modern operating room, glowing cyan holographic knee joint with alignment axes floating in front, deep navy background #0d3a5f, teal light accents #1b7f9e, clean futuristic, no blood, no readable text on screens.`
+   Alt：`即視膝 AccuKnee 混合實境人工膝關節導航示意圖`
+2. **3D 術前規劃**（P0）1200×800，`assets/images/tech-3d-planning.webp`
+   Prompt：`Semi-realistic illustration of 3D preoperative planning: large monitor showing a wireframe 3D knee model with implant sizing overlay, surgeon hand pointing, deep navy and cyan palette, no readable text or numbers on screen, clean medical tech style.`
+   Alt：`人工膝關節 3D 術前規劃示意圖`
+3. **導航精準定位特寫**（P1）1200×800，`assets/images/tech-navigation-closeup.webp`
+   Prompt：`Close-up semi-realistic illustration of computer navigation in knee replacement: holographic alignment lines and angle guides over a knee implant model, cyan glow on deep navy background, precision engineering feel, no blood, no text.`
+   Alt：`電腦導航精準定位示意圖`
+4. **智慧手術室全景**（P1，科技區背景或英文版）1600×900，`assets/images/tech-smart-or.webp`
+   Prompt：`Wide semi-realistic illustration of a smart operating room: navigation screens, mixed-reality headset, robotic arm silhouette in background, deep navy #0d3a5f with cyan accents, calm and clean, no patients' faces, no blood, no readable text.`
+   Alt：`智慧手術室示意圖`
+5. **數位分身／力線量測**（P2）1200×800，`assets/images/tech-digital-twin.webp` — 全身力線（hip-knee-ankle axis）全息量測圖，衛教文「為什麼手術要量力線」也可共用。
+
+### 7.4 V1.2 優先順序建議
+
+先 P0：半膝專長卡、MR 導航主視覺、3D 術前規劃（＋醫師核對髖／膝假體圖）→ 建首頁醫療科技區；再 P1：醫師姿勢變體、就醫流程圖、得獎圖換真實照片、導航特寫與智慧手術室；P2 視版面再補。

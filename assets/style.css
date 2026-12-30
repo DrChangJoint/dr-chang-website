@@ -76,3 +76,14 @@ footer{background:var(--dark) url(images/bg-pattern.webp) center/cover no-repeat
 .hero-home::after,.hero-en::after{content:"";display:block;height:320px;margin-top:1.4rem;border-radius:18px;background:url(images/hero-main.webp) 72% 18%/cover no-repeat}
 .hero-en::after{background-image:url(images/hero-en.webp)}
 }
+
+/* 門診與學經歷 */
+.profile-cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1rem}
+.profile-cols h3{color:var(--dark);font-size:1rem;margin-bottom:.4rem}
+.profile-cols ul{margin-left:1.2rem;color:var(--text);font-size:.95rem}
+.clinic-table{width:100%;border-collapse:collapse;background:#fff}
+.clinic-table th,.clinic-table td{border:1px solid #dbe7f1;padding:.6rem .9rem;text-align:left}
+.clinic-table th{background:var(--light);color:var(--dark)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:.7rem 1.4rem;border-radius:999px}
+.btn:hover{background:var(--accent);text-decoration:none}
+@media(max-width:760px){.profile-cols{grid-template-columns:1fr}}
