@@ -36,8 +36,8 @@ footer a{color:#fff}
 
 /* V1.1 圖片整合 */
 img{max-width:100%;height:auto;display:block}
-.hero-home{background:url(images/hero-main.webp) center right/cover no-repeat #eaf3fa;padding:4.5rem 1rem}
-.hero-en{background:url(images/hero-en.webp) center right/cover no-repeat #eaf3fa;padding:4.5rem 1rem}
+.hero-home{background:url(images/hero-main.webp) center 22%/cover no-repeat #eaf3fa;padding:4.5rem 1rem;min-height:540px;display:flex;align-items:center}
+.hero-en{background:url(images/hero-en.webp) center 22%/cover no-repeat #eaf3fa;padding:4.5rem 1rem;min-height:540px;display:flex;align-items:center}
 .hero-text{max-width:560px}
 .about-grid{display:grid;grid-template-columns:300px 1fr;gap:2rem;align-items:start}
 .portrait{width:100%;border-radius:18px;box-shadow:0 8px 24px rgba(13,58,95,.15)}
@@ -67,3 +67,6 @@ footer{background:var(--dark) url(images/bg-pattern.webp) center/cover no-repeat
 .category-grid{grid-template-columns:1fr}
 .news-layout,.clinic-layout{grid-template-columns:1fr}
 }
+
+.hero .sub{color:#33536b;font-weight:500}
+@media(max-width:760px){.hero-home,.hero-en{min-height:0;display:block}}
