@@ -53,3 +53,10 @@
 
 ChatGPT：「依 WEBSITE_AUTOMATION.md 交接格式，把網站衛教長文/SEO 候選/圖片交到 Drive Website_SEO，附 handoff 索引與 manifest.json，status 標 PENDING_PI_ARTICLE_APPROVAL，不自行發布。」
 Gemini：「依 WEBSITE_AUTOMATION.md 查核 Website_SEO 新交接的 SEO、競品缺口與醫療/法規紅線，報告交回 Drive，不改原文。」
+
+## 網站美化需求佇列（2027-01-02 張書豪核准）
+
+- 佇列檔：Drive Website_SEO 內 `WEBSITE_DESIGN_QUEUE.md`（本地副本 `design-queue/WEBSITE_DESIGN_QUEUE.md`），每項含 queueId／用途／尺寸／風格／prompt／檔名／優先序／狀態。
+- ChatGPT 開工先讀佇列，挑 TODO 最高優先批次製作，素材上傳回 Website_SEO 附 handoff＋manifest，檔名完全一致、不覆蓋舊檔。
+- Muse 每日檢查同時：(1) 盤點網站視覺缺口（缺圖、共用圖、OG 缺專屬圖、手機版問題）補進佇列；(2) 讀 ChatGPT 上傳素材，非解剖圖自動整合推送驗證；(3) 解剖圖（關節剖面／X 光／植入物）與 likeness 圖列 PENDING_PI，待 PI 核對才上線；(4) 同步佇列狀態並回報。
+- 社群圖標只用官方品牌資產，不 AI 仿繪 logo。
