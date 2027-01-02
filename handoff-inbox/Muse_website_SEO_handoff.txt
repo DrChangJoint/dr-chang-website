@@ -1,0 +1,20 @@
+張書豪醫師網站衛教 SEO V1.0｜第一批交接（2027-01-02）
+目標網站 https://drchangjoint.github.io/dr-chang-website/
+原始碼 https://github.com/DrChangJoint/dr-chang-website
+重要：目前僅候選交付，不可直接發布、不可假稱PI已審閱。維持原有網站樣式與所有既有文章。
+一、實測現況
+首頁、education.html、walk-more-recovery.html、sitemap.xml、網站子路徑robots.txt均回HTTP 200。衛教清單與sitemap均有5篇文章；首頁、分類頁與抽查的一篇文章已有title、meta description和OG，未見canonical及JSON-LD；範例文章未見相關文章與參考資料區塊。網站子路徑robots.txt內容允許抓取且指向sitemap，但GitHub Pages project網站真正robots規則須檢查網域根目錄 /robots.txt，不能單靠子路徑檔確認。Google Search Console索引狀態未查證。
+二、第一篇新增候選
+已由20270101「換膝後腳腫」首發與再發兩篇合併，保留同一網址與差異化網站內容；AAOS兩頁、NHS一頁2027-01-02查驗HTTP 200及相關段落。資料來源與臨床警訊見HTML及manifest。現有圖卡A Drive連結在manifest，尚未取得與檢查轉檔後圖片之實際公開路徑，候選不含錯誤圖像網址，OG先採用既有通用圖。
+三、上架程序（需先取得PI對本篇正式發布核准）
+1. 讀取GitHub最新版，確認articles/knee-replacement-swelling.html不存在，且現有sitemap及education.html無相同搜尋意圖；若已存在則合併到原網址，保留他方修改。
+2. 複製HTML到articles/knee-replacement-swelling.html；依PI核定稿移除候選註記、noindex/nofollow及候選署名；在可見區與JSON-LD填真實署名、發布日期、修改日期和審查資訊，未實際審閱者不可冒填。
+3. 將經驗收及有權使用的文章圖卡/封面放在assets/images/articles/knee-replacement-swelling.webp；實際核對圖片內容、尺寸及ALT描述，調整article-cover、OG image、JSON-LD image。若沒有可用圖片，用文字版卡片、不新增不存在的圖檔。
+4. education.html 現有.cards群組新增以下片段（文字版先行安全，不改其他卡片）：
+<div class="card" data-category="術後生活"><div class="card-body"><span class="tag">術後生活</span><h3><a href="articles/knee-replacement-swelling.html">人工膝關節術後腳腫多久會消？何時該就醫？</a></h3><p>換膝後腳踝、腳背腫？了解恢復趨勢、居家照護與何時需要就醫。</p></div></div>
+5. sitemap.xml 新增一個完全相同canonical網址的url節點；lastmod填真實上線日。將首頁與education.html增加canonical與正確H1，既有5篇文章逐一補Article及BreadcrumbList結構化資料、醫師資訊、相關頁、可核實來源（不得為補SEO捏造來源）；首頁建立Person/ProfilePage等適當資料，不宣稱Google會發rich result。
+6. 用原始網站樣式驗收手機/電腦版、HTTP 200、主文、canonical、HTML robots、站內連結、sitemap、圖片及JSON-LD。網站實際部署後驗證GitHub Pages公開頁；若有Search Console權限，提交sitemap並用URL檢查工具驗證，不把成功部署等同已收錄。
+四、歷史文章分批回補
+初批先處理互不重複的高價值搜尋意圖：腳腫、術後膝彎曲卡住、術後跛行、夜間疼痛、穿襪剪趾甲、上下車。網站已存在的「傷口麻木」與「走越多是否恢復越快」應優先補強原網址，不建立重複頁。後續依現有文案/Muse索引逐篇對照網站清單，合併每題兩篇FB文，只產一篇網站主頁；原稿、候選、PI核准、上線、實際URL與Google收錄驗證分開記錄。每輪優先完成既有影音與備份，再視餘裕處理一至三篇回補，禁止無授權的發布或覆寫。
+五、交接節點
+ChatGPT每日07:40既有排程已擴充SEO候選稿。Website_SEO資料夾供Muse或GitHub有權維護者安全合併。GitHub寫入權限及GSC權限尚未驗證；不表示目前已在線上新增任何文章。

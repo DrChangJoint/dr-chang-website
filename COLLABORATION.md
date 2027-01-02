@@ -68,3 +68,7 @@
 若 ChatGPT / Gemini 無法直接寫入 GitHub，沿用既有模式：
 供稿檔案放 Google Drive（ChatGPT 衛教素材既有流程），由 Muse 讀取、依本規範整理進 repo。
 Drive 上的原始檔不刪除、不覆蓋；醫療原文不自行修改。
+
+## 跨 AI 自動化流程（2027-01-02 起）
+
+完整流程見 [`WEBSITE_AUTOMATION.md`](WEBSITE_AUTOMATION.md)：ChatGPT 長文/SEO/圖、Gemini 查核競品、Muse 每日約 09:05 檢查 Drive `Website_SEO` 新交接（handoff 索引＋manifest＋內容檔三件齊全才整合）、去重搜尋意圖、已核准者自動整合推送驗證、待 PI 核准者只回報不發布、無新交接靜默。醫療內容不改說法，PI 為唯一核准者。
